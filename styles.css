@@ -1,0 +1,108 @@
+body{
+    margin: 0;
+    padding: 0;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6{
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+    color: white;
+}
+
+.wrapper{
+    width: 100%;
+    margin: 0 auto;
+    
+}
+
+main{
+    display: block;
+}
+
+.container{
+    width: 100%;
+    max-width: 760px;
+    margin : 0 auto;
+    padding: 0 20px;
+}
+
+section.module p{
+    margin-bottom: 40px;
+    color: white;
+}
+
+section.module:last-child{
+    margin-bottom: 0;
+}
+
+section.module h2{
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+section.module.content{
+    padding: 40px 0;
+    background: #0e4207;
+}
+
+section.module.parallax{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   height: 100vh !important;
+   width: 100%;
+   position: relative;
+   overflow: hidden;
+   background-position: 50% 50%;
+}
+
+section.module.parallax ::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 0, rgba(0,0,0,0) 40%, #000 100%);
+    z-index: 8;
+}
+
+section.module.parallax1{
+    background-image: url(https://images.pexels.com/photos/1287075/pexels-photo-1287075.jpeg);
+    background-attachment: fixed; 
+    background-size: cover;
+}
+
+section.module.parallax2{
+    background-image: url(https://images.pexels.com/photos/954739/pexels-photo-954739.jpeg);
+    background-attachment: fixed; 
+    background-size: cover;
+}
+
+section.module.parallax3{
+    background-image: url(https://images.pexels.com/photos/34950/pexels-photo.jpg);
+    background-attachment: fixed; 
+    background-size: cover;
+}
+
+section.module.parallax h1{
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    z-index: 10;
+    text-transform: uppercase;
+}
+
+.footer{
+    width: 100%;
+    padding: 20px 0;
+    background: #000;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
